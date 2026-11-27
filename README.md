@@ -1,6 +1,6 @@
 # Rem — Deadlock Dream Familiar (PSX)
 
-A PS1-style low-poly fan scene of Rem from Valve's *Deadlock*: a sleepy dream-world kid in a striped nightcap, with his Long Night candle, a lucky pillow and one Lil Helper. It all runs from a single HTML file.
+A PS1-style low-poly fan scene of Rem from Valve's *Deadlock*: a sleepy dream-world kid in an open patchwork pajama coat and a floppy nightcap. He holds his Long Night candle on a copper saucer and his lucky star pillow, with two Lil Helpers hopping behind him. Proportions, colours and clothing pattern follow the in-game model. It all runs from a single HTML file.
 
 ▶ Live: https://naiikaa.github.io/rem-deadlock/
 
@@ -16,7 +16,7 @@ A PS1-style low-poly fan scene of Rem from Valve's *Deadlock*: a sleepy dream-wo
 
 ## Style spec
 
-- Rem with candle and trinkets: **295** tris. Lil Helper: **82**. World: **248**. The HUD shows all three.
+- Rem with candle and pillow: **300** tris. Two Lil Helpers: **140**. World: **248**. The HUD shows all three.
 - Flat-shaded meshes. Every material, Points and Lines included, goes through `psx()` vertex snapping.
 - Every texture is a 64×64 canvas painted in code, with `NearestFilter` and no mipmaps. No image files.
 - The 3D view renders 540 px tall and is upscaled with `pixelated`. A post pass applies a 35 % cross soften and a 4×4 Bayer dither at 10 levels per channel.
